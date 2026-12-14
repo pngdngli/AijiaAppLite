@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:baselineAligned="false"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="10dp"
+    android:paddingBottom="4dp">
+
+    <Spinner
+        android:id="@+id/spinnerPlaybackDevices"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_weight="1"
+        android:layout_marginEnd="6dp"
+        android:background="@drawable/bg_btn_outline"
+        android:spinnerMode="dropdown" />
+
+    <Spinner
+        android:id="@+id/spinnerPlaybackDate"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_weight="1"
+        android:layout_marginStart="6dp"
+        android:background="@drawable/bg_btn_outline"
+        android:spinnerMode="dropdown" />
+</LinearLayout>

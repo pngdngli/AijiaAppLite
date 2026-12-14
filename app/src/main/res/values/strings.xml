@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">爱家</string>
+    <string name="tab_devices">设备</string>
+    <string name="tab_playback">回放</string>
+    <string name="tab_me">我的</string>
+</resources>

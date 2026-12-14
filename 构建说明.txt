@@ -1,0 +1,37 @@
+================================================
+ 爱家 App（AijiaAppLite）源码发行包  V1.0-Beta
+================================================
+
+一、环境要求
+  - JDK 17
+  - Android SDK：Platform android-34、Build-Tools 35.0.0
+  - Gradle 8.11.1（本包未含 wrapper jar，请用本机 gradle 或 Android Studio）
+
+二、编译方法
+  1. 复制 local.properties.example 为 local.properties，
+     把 sdk.dir 改成你本机的 Android SDK 路径。
+  2. 命令行编译（把 GRADLE 换成你的 gradle 可执行文件）：
+       GRADLE assembleRelease
+     产物：app/build/outputs/apk/release/app-release.apk
+  3. 或用 Android Studio 打开本目录，直接 Build > Generate Signed APK / Make Project。
+
+三、版本与兼容
+  - applicationId: com.example.aijia
+  - minSdk 24（Android 7.0） / targetSdk、compileSdk 34（Android 14）
+  - versionCode 27 / versionName V1.0-Beta
+
+四、依赖
+  - 仅 androidx.media3:media3-exoplayer:1.3.1
+  - 及 androidx.media3:media3-exoplayer-hls:1.3.1
+  - 网络、加密、二维码均为零依赖自实现
+  - 仓库已配置阿里云镜像加速（settings.gradle）
+
+五、签名说明
+  release 构建复用 debug 签名（signingConfigs.debug），
+  因此与开发过程中的各版本签名一致，可直接覆盖安装。
+
+六、目录结构
+  app/src/main/java   业务源码（api/auth/media/qr/ui/util）
+  app/src/main/res    布局与资源
+  app/proguard-rules.pro  R8 裁剪规则（保留 media3 与业务类）
+  爱家-V1.0-Beta-账号列表式.apk  已编译好的 release 裁剪版（可直接安装）
